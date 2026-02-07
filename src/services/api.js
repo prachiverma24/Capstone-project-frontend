@@ -1,5 +1,5 @@
 // Use environment variable if available, otherwise fallback to the provided Render URL
-const API_BASE = import.meta.env.VITE_API_BASE || 'https://hospital-backend-5o2k.onrender.com/api';
+const API_BASE = import.meta.env.VITE_API_BASE || 'https://capstone-project-backend-xtqd.onrender.com/api';
 
 /**
  * Helper to handle fetch responses and errors
